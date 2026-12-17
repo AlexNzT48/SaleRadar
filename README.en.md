@@ -14,7 +14,7 @@
 
 SaleRadar helps you decide when to buy a game. Choose your Steam region, set a price limit and see how much time is left on each deal. Set a price alert if you’d prefer to wait. **The Windows app is in Russian.**
 
-![Steam deals with price and discount filters](./catalog.png)
+![Steam deals with price and discount filters](./catalog.png?rev=494)
 
 In tile view, prices and buttons line up along the bottom of each row.
 
@@ -36,7 +36,7 @@ Open **Магазины** (Stores) to compare Steam with other retailers. Curren
 
 ![Steam and other store offers](./stores.png)
 
-### Marketplace search in 4.9.3
+### Marketplace search
 
 Plati.Market searches up to 100 listings per request. Select **Искать дальше** to load more. Check uncertain matches separately and confirm the edition and region with the seller. The arrow opens a marketplace. The magnifying glass runs a Google search on that site.
 
@@ -60,7 +60,7 @@ Requires Windows 10 or 11 x64, internet access and [Microsoft Edge WebView2 Runt
 
 Open «Настройки → Данные» (Settings → Data). SaleRadar clears cached covers and expired responses weekly by default. Choose a daily or 30-day schedule, or turn it off. Your last catalog, price history and lists stay intact.
 
-![Cache settings](./cache.png)
+![Cache settings](./cache.png?rev=2)
 
 </details>
 
