@@ -16,6 +16,8 @@ SaleRadar helps you decide when to buy a game. Choose your Steam region, set a p
 
 ![Steam deals with price and discount filters](./catalog.png)
 
+In tile view, prices and buttons line up along the bottom of each row.
+
 ## Find a better price
 
 Select **Сравнить** (Compare) on a game card or search with <kbd>Ctrl</kbd> + <kbd>K</kbd>. The overview shows the price in your region, player reviews and Steam Deck compatibility.
