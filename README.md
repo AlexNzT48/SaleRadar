@@ -10,6 +10,10 @@
   <a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download.png" width="248" alt="Скачать SaleRadar для Windows"></a>
 </p>
 
+<!-- saleradar-donate -->
+<p align="center"><a href="https://pay.cloudtips.ru/p/161745b2"><img alt="Поддержать разработку" src="https://img.shields.io/badge/%E2%99%A5-%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D1%83-56f4c7?style=for-the-badge&amp;labelColor=162337"></a></p>
+<!-- /saleradar-donate -->
+
 <p align="center">
   <a href="https://alexnzt48.github.io/SaleRadar/">Сайт</a> · <a href="#start">Как запустить</a> ·
   <a href="https://github.com/AlexNzT48/SaleRadar/releases">Все версии</a> ·
