@@ -1,0 +1,72 @@
+<p align="center"><a href="./README.md">Русский</a> · English</p>
+
+<p align="center"><img src="./hero-en.png" width="100%" alt="SaleRadar for Windows 10 and 11 x64. Steam deals and game price tracking."></p>
+
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=Release"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="File downloads" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=File%20downloads"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Support this project" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20Support%20this%20project"></a> </p>
+
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download-en.png" width="265" alt="Download SaleRadar for Windows"></a></p>
+
+<p align="center"><a href="#start">Get started</a> · <a href="https://github.com/AlexNzT48/SaleRadar/releases">All releases</a> · <a href="https://github.com/AlexNzT48/SaleRadar/issues/new">Report a bug</a></p>
+
+SaleRadar helps you decide when to buy a game. Choose your Steam region, set a price limit and see how much time is left on each deal. Set a price alert if you’d prefer to wait. **The Windows app is in Russian.**
+
+![Steam deals with price and discount filters](./catalog.png)
+
+## Find a better price
+
+Select **Сравнить** (Compare) on a game card or search with <kbd>Ctrl</kbd> + <kbd>K</kbd>. The overview shows the price in your region, player reviews and Steam Deck compatibility.
+
+![Cyberpunk 2077 game overview](./steam.png)
+
+### Price history
+
+In **История цен** (Price history), select a time range to see how the current price compares with recorded lows. In this example, a 65% discount brings the price to its lowest point this month.
+
+![Monthly price chart](./history.png)
+
+### Other stores
+
+Open **Магазины** (Stores) to compare Steam with other retailers. Currency conversions are estimates. Check the edition and activation region before buying.
+
+![Steam and other store offers](./stores.png)
+
+_Screenshots use sample data. Prices and discounts are illustrative._
+
+<a id="start"></a>
+
+## Get started
+
+1. Open the [latest release](https://github.com/AlexNzT48/SaleRadar/releases/latest).
+2. Under **Assets**, download `SaleRadar-<version>.zip`. The **Source code** archives do not include the application.
+3. Extract the ZIP to a separate folder and run `SaleRadar.exe`.
+
+Requires Windows 10 or 11 x64, internet access and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+
+<details>
+<summary><b>How do I get price alerts?</b></summary>
+
+Open a game and select «Уведомления» (Notifications). Leave SaleRadar running or minimize it to the system tray for background checks.
+
+</details>
+
+<details>
+<summary><b>Where can I find free games?</b></summary>
+
+In «Раздачи» (Giveaways), filter by store and offer type. Check whether the game is yours to keep after the promotion ends.
+
+</details>
+
+<details>
+<summary><b>How do updates work?</b></summary>
+
+Starting with 4.9.2, SaleRadar checks for updates at startup and every 24 hours while running. Configure checks, downloads and installation separately in «Настройки → Обновления» (Settings → Updates).
+
+</details>
+
+## Feedback
+
+If you find SaleRadar useful, click **Star** at the top of the repository.
+
+[Open an issue](https://github.com/AlexNzT48/SaleRadar/issues/new) with your SaleRadar and Windows versions, store region and steps to reproduce the problem. Hide personal details in screenshots. Never attach tokens, API keys or backups.
+
+SaleRadar is independent of Valve.
