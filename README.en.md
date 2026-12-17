@@ -2,11 +2,11 @@
 
 <p align="center"><img src="./hero-en.png" width="100%" alt="SaleRadar for Windows 10 and 11 x64. Steam deals and game price tracking."></p>
 
-<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=Release"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="File downloads" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=File%20downloads"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Support this project" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20Support%20this%20project"></a> </p>
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=Release"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="File downloads" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=File%20downloads"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Star on GitHub" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20Star%20on%20GitHub"></a> </p>
 
 <p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download-en.png" width="265" alt="Download SaleRadar for Windows"></a></p>
 
-<p align="center"><a href="#start">Get started</a> · <a href="https://github.com/AlexNzT48/SaleRadar/releases">All releases</a> · <a href="https://github.com/AlexNzT48/SaleRadar/issues/new">Report a bug</a></p>
+<p align="center"><a href="https://alexnzt48.github.io/SaleRadar/">Website</a> · <a href="#start">Get started</a> · <a href="https://github.com/AlexNzT48/SaleRadar/releases">All releases</a> · <a href="https://github.com/AlexNzT48/SaleRadar/issues/new">Report a bug</a></p>
 
 SaleRadar helps you decide when to buy a game. Choose your Steam region, set a price limit and see how much time is left on each deal. Set a price alert if you’d prefer to wait. **The Windows app is in Russian.**
 
@@ -30,6 +30,13 @@ Open **Магазины** (Stores) to compare Steam with other retailers. Curren
 
 ![Steam and other store offers](./stores.png)
 
+### Marketplace search in 4.9.3
+
+Plati.Market searches up to 100 listings per request. Select **Искать дальше** to load more. Check uncertain matches separately and confirm the edition and region with the seller. The arrow opens a marketplace. The magnifying glass runs a Google search on that site.
+
+![Manual price checks and additional results](./market.png)
+
+
 _Screenshots use sample data. Prices and discounts are illustrative._
 
 <a id="start"></a>
@@ -41,6 +48,15 @@ _Screenshots use sample data. Prices and discounts are illustrative._
 3. Extract the ZIP to a separate folder and run `SaleRadar.exe`.
 
 Requires Windows 10 or 11 x64, internet access and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+
+<details>
+<summary><b>How do I manage automatic cache cleanup?</b></summary>
+
+Open «Настройки → Данные» (Settings → Data). SaleRadar clears cached covers and expired responses weekly by default. Choose a daily or 30-day schedule, or turn it off. Your last catalog, price history and lists stay intact.
+
+![Cache settings](./cache.png)
+
+</details>
 
 <details>
 <summary><b>How do I get price alerts?</b></summary>

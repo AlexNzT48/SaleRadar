@@ -4,14 +4,14 @@
   <img src="./hero.png" width="100%" alt="SaleRadar. Скидки в Steam и сравнение цен на игры. Windows 10 и 11 x64. Без установки.">
 </p>
 
-<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Версия" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="Загрузки файлов" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Поддержать проект" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82"></a> </p>
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Версия" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="Загрузки файлов" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Поставить звезду" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%83"></a> </p>
 
 <p align="center">
   <a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download.png" width="248" alt="Скачать SaleRadar для Windows"></a>
 </p>
 
 <p align="center">
-  <a href="#start">Как запустить</a> ·
+  <a href="https://alexnzt48.github.io/SaleRadar/">Сайт</a> · <a href="#start">Как запустить</a> ·
   <a href="https://github.com/AlexNzT48/SaleRadar/releases">Все версии</a> ·
   <a href="https://github.com/AlexNzT48/SaleRadar/issues/new">Сообщить об ошибке</a>
 </p>
@@ -38,6 +38,15 @@ SaleRadar помогает решить, стоит ли покупать игр
 
 ![Сравнение цен в Steam, Fanatical, GOG, Humble Store и Green Man Gaming](./stores.png)
 
+### Поиск на площадках в 4.9.3
+
+SaleRadar проверяет до 100 объявлений Plati.Market за запрос и убирает повторы. Нажмите **«Искать дальше»**, чтобы загрузить следующие страницы. Спорные совпадения можно раскрыть отдельно. Проверьте способ активации и регион у продавца.
+
+В блоке «Проверить вручную» стрелка открывает площадку, а лупа запускает поиск по её сайту через Google.
+
+![Ручная проверка цен и поиск на Plati.Market](./market.png)
+
+
 _На скриншотах показаны демонстрационные данные. Цены и скидки приведены для примера._
 
 <a id="start"></a>
@@ -49,6 +58,15 @@ _На скриншотах показаны демонстрационные д�
 3. Распакуйте ZIP в отдельную папку и запустите `SaleRadar.exe`.
 
 Для работы нужны Windows 10 или 11 x64, подключение к интернету и [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+
+<details>
+<summary><b>Как настроить автоочистку кэша?</b></summary>
+
+Откройте «Настройки → Данные». По умолчанию обложки и устаревшие ответы удаляются раз в неделю. Можно выбрать ежедневную очистку, интервал в 30 дней или отключить её. Последний каталог, списки и история цен сохраняются.
+
+![Автоочистка кэша](./cache.png)
+
+</details>
 
 <details>
 <summary><b>Как получать уведомления о скидках?</b></summary>
