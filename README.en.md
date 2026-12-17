@@ -14,7 +14,15 @@
 
 SaleRadar helps you decide when to buy a game. Choose your Steam region, set a price limit and see how much time is left on each deal. Set a price alert if you’d prefer to wait. **The Windows app is in Russian.**
 
-![Steam deals with price and discount filters](./catalog.png?rev=494)
+## What’s new in 4.9.5
+
+- Set a budget and filter by region, edition and activation platform. Compare keys and gifts in one list, with the lowest prices first.
+- SaleRadar checks up to two extra Plati.Market pages automatically and shows seller ratings and sales counts when available.
+- Game actions now have icons and adapt to narrow windows.
+
+[Release notes and download for 4.9.5](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.9.5)
+
+![Steam deals with price and discount filters](./catalog.png?rev=495)
 
 In tile view, prices and buttons line up along the bottom of each row.
 
@@ -38,9 +46,9 @@ Open **Магазины** (Stores) to compare Steam with other retailers. Curren
 
 ### Marketplace search
 
-Plati.Market searches up to 100 listings per request. Select **Искать дальше** to load more. Check uncertain matches separately and confirm the edition and region with the seller. The arrow opens a marketplace. The magnifying glass runs a Google search on that site.
+Filter listings by region, edition, activation service and price. Accounts and subscriptions are hidden by default. You can hide US store prices. Select **Искать дальше** to continue. The strict region filter uses explicit KupiKod region data. Verify activation and fees before purchase.
 
-![Manual price checks and additional results](./market.png)
+![Manual price checks and additional results](./market.png?rev=495)
 
 
 _Screenshots use sample data. Prices and discounts are illustrative._
