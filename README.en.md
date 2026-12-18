@@ -14,13 +14,13 @@
 
 SaleRadar helps you decide when to buy a game. Choose your Steam region, set a price limit and see how much time is left on each deal. Set a price alert if you’d prefer to wait. **The Windows app is in Russian.**
 
-## What’s new in 4.9.8
+## What’s new in 4.9.9
 
-Select an edition or bundle badge to compare prices, inspect bundle contents and check which games you own. The game menu now shows the price and selected collections. My Lists previews saved filters. Catalog updates show estimated time remaining and explain Steam pauses.
+Refresh checks a selection of offers if the last full scan was less than 24 hours ago. Use the arrow next to Refresh for a full scan or request statistics. Once the full price list is available, metadata continues loading in the background.
 
-[Release notes and download for 4.9.8](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.9.8)
+[Release notes and download for 4.9.9](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.9.9)
 
-![Steam deals with price and discount filters](./catalog.png?rev=498)
+![Steam deals with price and discount filters](./catalog.png?rev=499)
 
 In tile view, prices and buttons line up along the bottom of each row.
 
@@ -34,7 +34,7 @@ Select **Сравнить** (Compare) on a game card or search with <kbd>Ctrl</k
 
 Discounts are checked against regular and sale prices. Local and imported discount records are shown separately. Opening price history updates the listing with the Steam app price for your region. Compare 30-day, 90-day, 365-day and all-time recorded lows, dates, average sale price and maximum discount. Results use available Steam records for the selected region. Checks may miss price changes. Screenshots use sample prices.
 
-![Hollow Knight price history](./history.png?rev=498)
+![Hollow Knight price history](./history.png?rev=499)
 
 ### Other stores
 
@@ -46,7 +46,7 @@ Open **Магазины** (Stores) to compare Steam with other retailers. Curren
 
 Filter listings by region, edition, activation service and price. Accounts and subscriptions are hidden by default. You can hide US store prices. Select **Искать дальше** to continue. The strict region filter uses explicit KupiKod region data. Verify activation and fees before purchase.
 
-![Manual price checks and additional results](./market.png?rev=498)
+![Manual price checks and additional results](./market.png?rev=499)
 
 
 _Screenshots use sample data. Prices and discounts are illustrative._
