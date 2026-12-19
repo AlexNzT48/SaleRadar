@@ -4,7 +4,7 @@
   <img src="./hero.png" width="100%" alt="SaleRadar. Скидки в Steam и сравнение цен на игры. Windows 10 и 11 x64. Без установки.">
 </p>
 
-<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Версия" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="Загрузки файлов" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Поставить звезду" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%83"></a> </p>
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Версия" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=4110&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="Загрузки файлов" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Поставить звезду" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%83"></a> </p>
 
 <p align="center">
   <a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download.png" width="248" alt="Скачать SaleRadar для Windows"></a>
@@ -22,15 +22,15 @@
 
 SaleRadar помогает решить, стоит ли покупать игру сейчас. Выберите регион Steam, задайте бюджет и посмотрите, сколько времени осталось до конца скидки. Если цена пока высока, включите уведомление о снижении.
 
-## Что нового в 4.10.3
+## Что нового в 4.11.0
 
-В календаре теперь видны акции 25 популярных издателей, включая Ubisoft, Bethesda и Capcom. Для этого не нужно входить в Steam или добавлять игры в избранное.
+SaleRadar теперь доступен на русском и английском. Переключить язык можно в разделе «Настройки → Интерфейс → Язык» без перезапуска. Регион Steam и валюта останутся прежними.
 
-SaleRadar проверяет анонсы каждые 6 часов, пока приложение запущено. Одинаковые акции отображаются один раз. В разделе «Календарь → Мои издатели» можно отключить общий список, сохранив персональный подбор и закреплённых издателей.
+На карточках видно, поддерживает ли игра выбранный язык и есть ли озвучка. В фильтрах можно выбрать русский или английский независимо от языка приложения. После быстрой прокрутки каталога скриншоты загружаются при наведении на карточку.
 
-[Описание и загрузка версии 4.10.3](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.10.3)
+[Описание и загрузка версии 4.11.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.11.0)
 
-![Каталог скидок Steam с фильтрами по цене и размеру скидки](./catalog.png?rev=4103)
+![Каталог скидок Steam с фильтрами по цене и размеру скидки](./catalog.png?rev=4110)
 
 В режиме «Плитка» цены и кнопки выровнены по нижнему краю карточек.
 
@@ -44,7 +44,7 @@ SaleRadar проверяет анонсы каждые 6 часов, пока п
 
 SaleRadar сверяет размер скидки с обычной и итоговой ценой. Максимум за время наблюдений и максимум по доступному архиву IsThereAnyDeal отображаются отдельно. При проверке основной игры SaleRadar обновляет цену и скидку в каталоге по данным её страницы в Steam. На вкладке «История цен» видны минимумы за 30, 90 и 365 дней и за всё время наблюдений. Сравните сегодняшнюю цену со средней по акциям и посмотрите, когда игра стоила дешевле всего. При просмотре истории SaleRadar пересчитывает статистику без удаления исходных данных. Старые записи без обычной цены остаются на графике и не участвуют в расчёте скидок. Расчёты учитывают только доступные записи Steam для выбранного региона. Между проверками возможны пропуски. Если известна только одна цена, карточка показывает «Одна цена в истории». После изменения цены появится сравнение. Цены на скриншотах приведены для примера.
 
-![История цен Hollow Knight](./history.png?rev=4103)
+![История цен Hollow Knight](./history.png?rev=4110)
 
 ### Сколько просят другие магазины
 
@@ -60,7 +60,7 @@ SaleRadar сверяет размер скидки с обычной и итог
 
 В блоке «Проверить вручную» стрелка открывает площадку, а лупа запускает поиск по её сайту через Google.
 
-![Ручная проверка цен и поиск на Plati.Market](./market.png?rev=4103)
+![Ручная проверка цен и поиск на Plati.Market](./market.png?rev=4110)
 
 
 _На скриншотах показаны демонстрационные данные. Цены и скидки приведены для примера._
