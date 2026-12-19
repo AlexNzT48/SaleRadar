@@ -2,7 +2,7 @@
 
 <p align="center"><img src="./hero-en.png" width="100%" alt="SaleRadar for Windows 10 and 11 x64. Steam deals and game price tracking."></p>
 
-<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=4110&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=Release"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="File downloads" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=File%20downloads"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Star on GitHub" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20Star%20on%20GitHub"></a> </p>
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=4120&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=Release"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="File downloads" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=File%20downloads"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Star on GitHub" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20Star%20on%20GitHub"></a> </p>
 
 <p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download-en.png" width="265" alt="Download SaleRadar for Windows"></a></p>
 
@@ -14,41 +14,43 @@
 
 SaleRadar helps you decide when to buy a game. Choose your Steam region, set a price limit and see how much time is left on each deal. Set a price alert if you’d prefer to wait.
 
-## What’s new in 4.11.0
+## What’s new in 4.12.0
 
-SaleRadar is now available in English and Russian. Switch languages in **Settings → Interface → Language** without restarting the app. Your Steam region and currency stay the same.
+SaleRadar loads the catalog for your Steam region at startup and checks for changes on the server every five minutes. Hover over the timestamp below the heading to see when the full scan finished.
 
-Game cards show language and audio support for your interface language. You can filter by English or Russian support in either interface. Hover over a game to see screenshots, even after scrolling quickly through the catalog.
+Open a game’s price history to see shared observations for your region. The server keeps tracking prices while your PC is off. If only one price is available, comparisons will appear after a price change.
 
-[Release notes and download for 4.11.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.11.0)
+The settings are simpler. Closing the window now minimizes SaleRadar to the system tray by default. Quitting the app stops personal alerts.
 
-![Steam deals with price and discount filters](./catalog-en.png?rev=4110)
+[Release notes and download for 4.12.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.12.0)
 
-In tile view, prices and buttons line up along the bottom of each row.
+![Steam deals with price and discount filters](./catalog-en.png?rev=4120)
+
+Sample prices. The app includes the server certificate. No separate installation is required.
 
 ## Find a better price
 
 Select **Compare** on a game card or search with <kbd>Ctrl</kbd> + <kbd>K</kbd>. The overview shows the price in your region, player reviews and Steam Deck compatibility.
 
-![Cyberpunk 2077 game overview](./steam-en.png?rev=4110)
+![Cyberpunk 2077 game overview](./steam-en.png?rev=4120)
 
 ### Price history
 
 Discounts are checked against regular and sale prices. Local and imported discount records are shown separately. Opening price history updates the listing with the Steam app price for your region. Compare 30-day, 90-day, 365-day and all-time recorded lows, dates, average sale price and maximum discount. Results use available Steam records for the selected region. Checks may miss price changes. Screenshots use sample prices.
 
-![Hollow Knight price history](./history-en.png?rev=4110)
+![Hollow Knight price history](./history-en.png?rev=4120)
 
 ### Other stores
 
 Open **Stores** to compare Steam with other retailers. Currency conversions are estimates. Check the edition and activation region before buying.
 
-![Steam and other store offers](./stores-en.png?rev=4110)
+![Steam and other store offers](./stores-en.png?rev=4120)
 
 ### Marketplace search
 
 Filter listings by region, edition, activation service and price. Accounts and subscriptions are hidden by default. You can hide US store prices. Select **Search more on Plati.Market** to continue. The strict region filter uses explicit KupiKod region data. Verify activation and fees before purchase.
 
-![Manual price checks and additional results](./market-en.png?rev=4110)
+![Manual price checks and additional results](./market-en.png?rev=4120)
 
 
 _Screenshots use sample data. Prices and discounts are illustrative._
@@ -64,11 +66,11 @@ _Screenshots use sample data. Prices and discounts are illustrative._
 Requires Windows 10 or 11 x64, internet access and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 
 <details>
-<summary><b>How do I manage automatic cache cleanup?</b></summary>
+<summary><b>How do I back up my data?</b></summary>
 
-Open **Settings → Data**. SaleRadar clears cached covers and expired responses weekly by default. Choose a daily or 30-day schedule, or turn it off. Your last catalog, price history and lists stay intact.
+In **Settings → Data**, select **Save backup**. Keep the JSON file private. Use **Restore from file** to import it. Shared price history downloads separately. Covers and expired responses are cleared weekly.
 
-![Cache settings](./cache-en.png?rev=4110)
+![Backup and cache settings](./data-en.png?rev=4120)
 
 </details>
 
