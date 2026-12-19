@@ -30,25 +30,25 @@ In tile view, prices and buttons line up along the bottom of each row.
 
 Select **Compare** on a game card or search with <kbd>Ctrl</kbd> + <kbd>K</kbd>. The overview shows the price in your region, player reviews and Steam Deck compatibility.
 
-![Cyberpunk 2077 game overview](./steam.png)
+![Cyberpunk 2077 game overview](./steam-en.png?rev=4110)
 
 ### Price history
 
 Discounts are checked against regular and sale prices. Local and imported discount records are shown separately. Opening price history updates the listing with the Steam app price for your region. Compare 30-day, 90-day, 365-day and all-time recorded lows, dates, average sale price and maximum discount. Results use available Steam records for the selected region. Checks may miss price changes. Screenshots use sample prices.
 
-![Hollow Knight price history](./history.png?rev=4110)
+![Hollow Knight price history](./history-en.png?rev=4110)
 
 ### Other stores
 
 Open **Stores** to compare Steam with other retailers. Currency conversions are estimates. Check the edition and activation region before buying.
 
-![Steam and other store offers](./stores.png)
+![Steam and other store offers](./stores-en.png?rev=4110)
 
 ### Marketplace search
 
 Filter listings by region, edition, activation service and price. Accounts and subscriptions are hidden by default. You can hide US store prices. Select **Search more on Plati.Market** to continue. The strict region filter uses explicit KupiKod region data. Verify activation and fees before purchase.
 
-![Manual price checks and additional results](./market.png?rev=4110)
+![Manual price checks and additional results](./market-en.png?rev=4110)
 
 
 _Screenshots use sample data. Prices and discounts are illustrative._
@@ -68,7 +68,7 @@ Requires Windows 10 or 11 x64, internet access and [Microsoft Edge WebView2 Runt
 
 Open **Settings → Data**. SaleRadar clears cached covers and expired responses weekly by default. Choose a daily or 30-day schedule, or turn it off. Your last catalog, price history and lists stay intact.
 
-![Cache settings](./cache.png?rev=2)
+![Cache settings](./cache-en.png?rev=4110)
 
 </details>
 
