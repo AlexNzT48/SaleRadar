@@ -24,33 +24,35 @@ The settings are simpler. Closing the window now minimizes SaleRadar to the syst
 
 [Release notes and download for 4.12.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.12.0)
 
-![Steam deals with price and discount filters](./catalog-en.png?rev=4120)
+![Steam deals with price and discount filters](./catalog-en.png?rev=4120-us)
 
-Sample prices. The app includes the server certificate. No separate installation is required.
+The screenshots show sample prices for the US Steam region in US dollars ($). The app includes the server certificate. No separate installation is required.
 
 ## Find a better price
 
 Select **Compare** on a game card or search with <kbd>Ctrl</kbd> + <kbd>K</kbd>. The overview shows the price in your region, player reviews and Steam Deck compatibility.
 
-![Cyberpunk 2077 game overview](./steam-en.png?rev=4120)
+![Cyberpunk 2077 game overview](./steam-en.png?rev=4120-us)
 
 ### Price history
 
 Discounts are checked against regular and sale prices. Local and imported discount records are shown separately. Opening price history updates the listing with the Steam app price for your region. Compare 30-day, 90-day, 365-day and all-time recorded lows, dates, average sale price and maximum discount. Results use available Steam records for the selected region. Checks may miss price changes. Screenshots use sample prices.
 
-![Hollow Knight price history](./history-en.png?rev=4120)
+![Hollow Knight price history](./history-en.png?rev=4120-us)
 
 ### Other stores
 
 Open **Stores** to compare Steam with other retailers. Currency conversions are estimates. Check the edition and activation region before buying.
 
-![Steam and other store offers](./stores-en.png?rev=4120)
+![Steam and other store offers](./stores-en.png?rev=4120-us)
 
 ### Marketplace search
 
+Plati.Market lists prices in Russian rubles (₽) even when the Steam region is set to the US.
+
 Filter listings by region, edition, activation service and price. Accounts and subscriptions are hidden by default. You can hide US store prices. Select **Search more on Plati.Market** to continue. The strict region filter uses explicit KupiKod region data. Verify activation and fees before purchase.
 
-![Manual price checks and additional results](./market-en.png?rev=4120)
+![Manual price checks and additional results](./market-en.png?rev=4120-us)
 
 
 _Screenshots use sample data. Prices and discounts are illustrative._

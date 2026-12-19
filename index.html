@@ -29,6 +29,6 @@ const shot=document.querySelector('#shot'),zoom=document.querySelector('#zoom');
 const tabs=document.querySelectorAll('#tabs button');
 for(const tab of tabs)tab.onclick=()=>{
  for(const t of tabs)t.setAttribute('aria-pressed',String(t===tab));
- zoom.href=shot.src=tab.dataset.file+'.png'+(tab.dataset.file==='data'?'?rev=4120':['catalog','catalog-en','market','history'].includes(tab.dataset.file)?'?rev=4120':'');shot.alt=tab.textContent+' в SaleRadar';
+ zoom.href=shot.src=tab.dataset.file+'.png'+(tab.dataset.file==='catalog-en'?'?rev=4120-us':tab.dataset.file==='data'?'?rev=4120':['catalog','catalog-en','market','history'].includes(tab.dataset.file)?'?rev=4120':'');shot.alt=tab.textContent+' в SaleRadar';
 };
 </script></body></html>
