@@ -12,24 +12,27 @@
 
 <p align="center"><a href="https://alexnzt48.github.io/SaleRadar/">Website</a> · <a href="#start">Get started</a> · <a href="https://github.com/AlexNzT48/SaleRadar/releases">All releases</a> · <a href="https://github.com/AlexNzT48/SaleRadar/issues/new">Report a bug</a></p>
 
-SaleRadar helps you decide when to buy a game. Choose your Steam region, set a price limit and see how much time is left on each deal. Set a price alert if you’d prefer to wait.
+SaleRadar tracks Steam deals, compares prices across stores and lets you know when a game hits your target price. Choose a region to see prices in your currency. You can browse without signing in.
+
+[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v4.13.0/SaleRadar-4.13.0.zip)
+
+![SaleRadar home page with daily deals and giveaways](./home-en.png)
+
+*The screenshot shows sample prices in US dollars.*
 
 ## What’s new in 4.13.0
 
-Save a game on [mysaleradar.ru](https://mysaleradar.ru/) and pick up the same list in Windows. Choose **Sign in through Steam** in the app and confirm the request in the browser on that PC. You can browse deals without signing in.
+**One account for the web and Windows.** Save a game in your browser and open the same favorites list on your PC. Sign in through Steam in the app and confirm the request in your browser on that PC. Your cart, collections, filter presets and shared settings sync too.
 
-- Sync favorites, cart, collections, filter presets and shared settings. Guest lists in your browser stay separate unless you choose to add them.
-- Load available library, wishlist and playtime data in your Steam profile. Check regional wishlist prices, see which games have no price yet and set price alerts.
-- Review detected RAM, CPU and GPU under Settings → System. You can edit the values or send them to your browser with confirmation.
-- Sign out on this PC or end all sessions from the website.
+**Wishlist totals.** Load available Steam data on the Games tab and check prices to see how much your wishlist costs in your region and how much you’d save. If prices are missing, SaleRadar shows how many games it included in the total.
 
-When connecting Windows, local lists merge with account data. PC filter presets take precedence if names match. To keep a backup, open Settings → Data before updating.
+**Price alerts.** Choose a favorite and enter the price you’re willing to pay. You can also enable alerts for new giveaways.
 
-[Release notes and download for 4.13.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.13.0)
+**PC specs.** Under Settings → System, the Windows app detects your RAM, CPU and GPU. You can edit the values manually. Sharing them with your browser requires separate confirmation.
 
-![Steam deals with price and discount filters](./catalog-en.png?rev=4120-us)
+When you connect your PC, local lists merge with your account. If filter presets have the same name, the PC version takes priority. You can keep browser guest lists separate. To back up your data before updating, open Settings → Data.
 
-The screenshots show sample prices for the US Steam region in US dollars ($). The app includes the server certificate. No separate installation is required.
+[Full release notes for 4.13.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.13.0)
 
 ## Find a better price
 
