@@ -14,15 +14,18 @@
 
 SaleRadar helps you decide when to buy a game. Choose your Steam region, set a price limit and see how much time is left on each deal. Set a price alert if you’d prefer to wait.
 
-## What’s new in 4.12.0
+## What’s new in 4.13.0
 
-SaleRadar loads the catalog for your Steam region at startup and checks for changes on the server every five minutes. Hover over the timestamp below the heading to see when the full scan finished.
+Save a game on [mysaleradar.ru](https://mysaleradar.ru/) and pick up the same list in Windows. Choose **Sign in through Steam** in the app and confirm the request in the browser on that PC. You can browse deals without signing in.
 
-Open a game’s price history to see shared observations for your region. The server keeps tracking prices while your PC is off. If only one price is available, comparisons will appear after a price change.
+- Sync favorites, cart, collections, filter presets and shared settings. Guest lists in your browser stay separate unless you choose to add them.
+- Load available library, wishlist and playtime data in your Steam profile. Check regional wishlist prices, see which games have no price yet and set price alerts.
+- Review detected RAM, CPU and GPU under Settings → System. You can edit the values or send them to your browser with confirmation.
+- Sign out on this PC or end all sessions from the website. Telegram delivery is disabled in this release.
 
-The settings are simpler. Closing the window now minimizes SaleRadar to the system tray by default. Quitting the app stops personal alerts.
+When connecting Windows, local lists merge with account data. PC filter presets take precedence if names match. To keep a backup, open Settings → Data before updating.
 
-[Release notes and download for 4.12.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.12.0)
+[Release notes and download for 4.13.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v4.13.0)
 
 ![Steam deals with price and discount filters](./catalog-en.png?rev=4120-us)
 
