@@ -21,7 +21,7 @@ Save a game on [mysaleradar.ru](https://mysaleradar.ru/) and pick up the same li
 - Sync favorites, cart, collections, filter presets and shared settings. Guest lists in your browser stay separate unless you choose to add them.
 - Load available library, wishlist and playtime data in your Steam profile. Check regional wishlist prices, see which games have no price yet and set price alerts.
 - Review detected RAM, CPU and GPU under Settings → System. You can edit the values or send them to your browser with confirmation.
-- Sign out on this PC or end all sessions from the website. Telegram delivery is disabled in this release.
+- Sign out on this PC or end all sessions from the website.
 
 When connecting Windows, local lists merge with account data. PC filter presets take precedence if names match. To keep a backup, open Settings → Data before updating.
 
