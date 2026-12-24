@@ -4,7 +4,7 @@
   <img src="./hero.png" width="100%" alt="SaleRadar. Скидки в Steam и сравнение цен на игры. Windows 10 и 11 x64. Без установки.">
 </p>
 
-<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Версия" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=5019&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="Загрузки файлов" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Поставить звезду" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%83"></a> </p>
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Версия" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=5020&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="Загрузки файлов" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Поставить звезду" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%83"></a> </p>
 
 <p align="center">
   <a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download.png" width="248" alt="Скачать SaleRadar для Windows"></a>
@@ -22,23 +22,21 @@
 
 SaleRadar показывает скидки в Steam, сравнивает цены в магазинах и сообщает, когда игра подешевеет до нужной суммы. Выберите регион, чтобы видеть цены в своей валюте. Смотреть предложения можно без входа.
 
-[Открыть в браузере](https://mysaleradar.ru/) · [Скачать для Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.0.19/SaleRadar-5.0.19.zip)
+[Открыть в браузере](https://mysaleradar.ru/) · [Скачать для Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.0.20/SaleRadar-5.0.20.zip)
 
 ![Главная страница SaleRadar со скидками дня и бесплатными раздачами](./home-ru.png)
 
-## Что изменилось с 5.0.18
+## Что изменилось с 5.0.19
 
-- В свёрнутом меню категории каталога открываются справа. «Все предложения» показывает весь каталог с учётом ваших фильтров.
-- На телефоне жест «Назад» закрывает поиск или фильтры, возвращает к предыдущему разделу и восстанавливает позицию в каталоге.
-- В поиске и списках появились обложки. Историю поиска можно очистить рядом с заголовком «Недавние игры».
-- Цены и скидки наборов показаны для выбранного региона. Steam может пересчитать их с учётом уже купленных игр и дополнений.
-- Нажмите номер версии внизу страницы, чтобы открыть историю изменений.
+- Откройте «Установить на телефон» на компьютере и отсканируйте QR-код. На Android можно подтвердить установку в поддерживаемом браузере. На iPhone откройте ссылку в Safari и выберите «Поделиться» → «На экран Домой».
+- Обновили нижнюю часть страницы на телефоне. Кнопка загрузки для Windows занимает всю ширину, а ссылки на информацию о приложении и источниках расположены рядом.
+- Сервер объединяет одинаковые запросы и временно сохраняет публичные данные об играх. Если сервер недоступен, Windows-приложение может обратиться к источнику напрямую.
 
 ![Фильтры каталога на ПК](./filters5014.png)
 
 *Цены и статистика на скриншотах приведены для примера.*
 
-[Все изменения в версии 5.0.19](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.0.19)
+[Все изменения в версии 5.0.20](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.0.20)
 
 ## Где выгоднее купить игру
 
