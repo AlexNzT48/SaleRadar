@@ -2,7 +2,7 @@
 
 <p align="center"><img src="./hero-en.png" width="100%" alt="SaleRadar for Windows 10 and 11 x64. Steam deals and game price tracking."></p>
 
-<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=5019&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=Release"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="File downloads" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=File%20downloads"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Star on GitHub" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20Star%20on%20GitHub"></a> </p>
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=5020&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=Release"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="File downloads" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=File%20downloads"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Star on GitHub" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20Star%20on%20GitHub"></a> </p>
 
 <p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download-en.png" width="265" alt="Download SaleRadar for Windows"></a></p>
 
@@ -14,23 +14,21 @@
 
 SaleRadar tracks Steam deals, compares prices across stores and lets you know when a game hits your target price. Choose a region to see prices in your currency. You can browse without signing in.
 
-[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.0.19/SaleRadar-5.0.19.zip)
+[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.0.20/SaleRadar-5.0.20.zip)
 
 ![SaleRadar home page with daily deals and giveaways](./home-en.png)
 
 *The screenshot shows sample prices in US dollars.*
 
-## Changes since 5.0.18
+## Changes since 5.0.19
 
-- Open categories beside the collapsed sidebar. All offers shows the full catalog with your filters applied.
-- On mobile, Back dismisses search or filters, returns to the previous section and restores your catalog position.
-- Search and game lists now show covers. Clear your search history next to Recent games.
-- Bundle prices and discounts reflect the selected region. Steam may adjust the total for games and DLC you already own.
-- Click the version number in the footer to read release notes.
+- Scan the QR code on your computer to open SaleRadar on your phone. Confirm installation in a supported Android browser. On iPhone, open the link in Safari and select Share → Add to Home Screen.
+- The mobile footer puts the Windows download button below the About and Data sources links.
+- SaleRadar combines identical requests and caches public game data on the server. If the service is unavailable, the Windows app can request the data directly.
 
 *Screenshots use sample data.*
 
-[Full release notes for 5.0.19](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.0.19)
+[Full release notes for 5.0.20](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.0.20)
 
 ## Find a better price
 
