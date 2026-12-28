@@ -4,7 +4,7 @@
   <img src="./hero.png" width="100%" alt="SaleRadar. Скидки в Steam и сравнение цен на игры. Windows 10 и 11 x64. Без установки.">
 </p>
 
-<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Версия" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=5100&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="Загрузки файлов" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Поставить звезду" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%83"></a> </p>
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Версия" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=5120&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="Загрузки файлов" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Поставить звезду" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%83"></a> </p>
 
 <p align="center">
   <a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download.png" width="248" alt="Скачать SaleRadar для Windows"></a>
@@ -20,23 +20,29 @@
   <a href="https://github.com/AlexNzT48/SaleRadar/issues/new">Сообщить об ошибке</a>
 </p>
 
-SaleRadar показывает скидки в Steam, сравнивает цены в магазинах и сообщает, когда игра подешевеет до нужной суммы. Выберите регион, чтобы видеть цены в своей валюте. Смотреть предложения можно без входа.
+SaleRadar помогает решить, когда и где купить игру. Выберите регион, сравните цену Steam с предложениями других магазинов и посмотрите, как часто игра бывает на распродаже. Каталог доступен без входа в браузере, на телефоне и в приложении для Windows.
 
-[Открыть в браузере](https://mysaleradar.ru/) · [Скачать для Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.0/SaleRadar-5.1.0.zip)
+[Открыть в браузере](https://mysaleradar.ru/) · [Скачать для Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.2/SaleRadar-5.1.2.zip)
 
 ![Главная страница SaleRadar со скидками дня и бесплатными раздачами](./home-ru.png)
 
-## Что нового в 5.1.0
+## Что нового в 5.1.2
 
-- В «Моих играх» появился калькулятор Steam. Введите ссылку на открытый профиль, чтобы посмотреть игровое время, достижения и игры без запуска.
-- На вкладке «Стоимость» можно проверить, какие цены вошли в расчёт, и сравнить два региона по одному набору игр. Сумма показывает, во сколько обошлась бы повторная покупка по известным ценам.
-- Калькулятор сохраняет цены отдельно для каждого региона и обновляет их в фоне.
+- **Уведомления на сайте и в Windows.** Войдите через Steam, откройте «Уведомления» в карточке игры и сохраните условия. Например, выберите скидку от 50 % или новый минимум цены. Можно дождаться любого условия или всех сразу.
+- **Проверка при выключенном ПК.** Сохранённые в аккаунте правила проверяет сервер. Если за одну проверку совпало несколько условий для одной игры и региона, они придут одним сообщением.
+- **Галерея на сайте.** В «Обзоре» сразу виден большой скриншот. Трейлер загружается по нажатию. Если видео недоступно, останется выбранный кадр.
+
+[Все изменения в версии 5.1.2](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.2)
+
+## Сколько стоит библиотека Steam
+
+Откройте [калькулятор](https://mysaleradar.ru/calculator) и вставьте ссылку на открытый профиль Steam. Вы увидите игровое время, достижения и оценку повторной покупки библиотеки по известным ценам. На вкладке «Стоимость» можно сравнить два региона по одним и тем же играм.
+
+При повторном открытии виден последний завершённый расчёт. Пока обновляются цены, сумма и цена часа остаются на экране.
 
 ![Фильтры каталога на ПК](./filters5014.png)
 
 *Цены и статистика на скриншотах приведены для примера.*
-
-[Все изменения в версии 5.1.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.0)
 
 ## Где выгоднее купить игру
 
@@ -91,7 +97,9 @@ _На скриншотах показаны демонстрационные д�
 <details>
 <summary><b>Как получать уведомления о скидках?</b></summary>
 
-Откройте карточку игры и перейдите на вкладку «Уведомления». Для фоновых проверок оставьте SaleRadar открытым или сверните его в трей.
+Сообщения сохраняются в аккаунте. Чтобы получать их в браузере, включите Push на нужном устройстве и разрешите уведомления. Для всплывающих уведомлений Windows оставьте SaleRadar открытым или сверните в трей.
+
+Если вы настраивали правило только на ПК, откройте его в приложении после входа через Steam, проверьте регион и нажмите «Сохранить».
 
 </details>
 
