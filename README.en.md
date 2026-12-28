@@ -14,19 +14,19 @@
 
 SaleRadar helps you decide when and where to buy a game. Choose your region, compare Steam prices with other stores and see how often a game goes on sale. Browse without signing in on the web, on your phone or in the Windows app.
 
-[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.2/SaleRadar-5.1.2.zip)
+[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.3/SaleRadar-5.1.3.zip)
 
 ![SaleRadar home page with daily deals and giveaways](./home-en.png)
 
 *The screenshot shows sample prices in US dollars.*
 
-## What's new in 5.1.2
+## What's new in 5.1.3
 
-- **Shared alerts on the web and Windows.** Sign in through Steam, open **Notifications** on a game page and save your conditions. Choose a discount of at least 50%, a new price low or another condition. You can require any or all of them to match.
-- **Checks while your PC is off.** The server checks rules saved to your account. Conditions that match during the same check for one game and region appear in a single message.
-- **Web gallery.** The overview opens with a large screenshot. The trailer loads when you select it. If playback fails, your selected screenshot stays visible.
+The **Overview** tab now has the same layout on the website and in the Windows app. It lists editions and bundles, system requirements, and reviews from the past 30 days. Below the reviews, you can open similar games and compare prices in your region.
 
-[Full release notes for 5.1.2](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.2)
+If a trailer fails to load, the gallery keeps the screenshot you selected.
+
+[Full release notes for 5.1.3](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.3)
 
 ## Estimate the value of your Steam library
 
