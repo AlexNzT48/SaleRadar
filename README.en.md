@@ -2,7 +2,7 @@
 
 <p align="center"><img src="./hero-en.png" width="100%" alt="SaleRadar for Windows 10 and 11 x64. Steam deals and game price tracking."></p>
 
-<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=5100&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=Release"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="File downloads" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=File%20downloads"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Star on GitHub" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20Star%20on%20GitHub"></a> </p>
+<p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AlexNzT48/SaleRadar?rev=5120&amp;style=flat-square&amp;labelColor=162337&amp;color=56f4c7&amp;label=Release"></a> <a href="https://github.com/AlexNzT48/SaleRadar/releases"><img alt="File downloads" src="https://img.shields.io/github/downloads/AlexNzT48/SaleRadar/total?style=flat-square&amp;labelColor=162337&amp;color=86ccff&amp;label=File%20downloads"></a> <a href="https://github.com/AlexNzT48/SaleRadar"><img alt="Star on GitHub" src="https://img.shields.io/github/stars/AlexNzT48/SaleRadar?style=flat-square&amp;labelColor=162337&amp;color=ffda82&amp;label=%E2%98%85%20Star%20on%20GitHub"></a> </p>
 
 <p align="center"><a href="https://github.com/AlexNzT48/SaleRadar/releases/latest"><img src="./download-en.png" width="265" alt="Download SaleRadar for Windows"></a></p>
 
@@ -12,23 +12,29 @@
 
 <p align="center"><a href="https://alexnzt48.github.io/SaleRadar/">Website</a> · <a href="#start">Get started</a> · <a href="https://github.com/AlexNzT48/SaleRadar/releases">All releases</a> · <a href="https://github.com/AlexNzT48/SaleRadar/issues/new">Report a bug</a></p>
 
-SaleRadar tracks Steam deals, compares prices across stores and lets you know when a game hits your target price. Choose a region to see prices in your currency. You can browse without signing in.
+SaleRadar helps you decide when and where to buy a game. Choose your region, compare Steam prices with other stores and see how often a game goes on sale. Browse without signing in on the web, on your phone or in the Windows app.
 
-[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.0/SaleRadar-5.1.0.zip)
+[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.2/SaleRadar-5.1.2.zip)
 
 ![SaleRadar home page with daily deals and giveaways](./home-en.png)
 
 *The screenshot shows sample prices in US dollars.*
 
-## What's new in 5.1.0
+## What's new in 5.1.2
 
-- Open the Steam calculator under My Games and enter a public profile URL to see playtime, achievements and games you haven't played.
-- Review which prices contribute to the estimated cost of buying your library again. Regional comparisons use only games priced in both regions.
-- The calculator saves prices by region and refreshes them in the background.
+- **Shared alerts on the web and Windows.** Sign in through Steam, open **Notifications** on a game page and save your conditions. Choose a discount of at least 50%, a new price low or another condition. You can require any or all of them to match.
+- **Checks while your PC is off.** The server checks rules saved to your account. Conditions that match during the same check for one game and region appear in a single message.
+- **Web gallery.** The overview opens with a large screenshot. The trailer loads when you select it. If playback fails, your selected screenshot stays visible.
+
+[Full release notes for 5.1.2](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.2)
+
+## Estimate the value of your Steam library
+
+Open the [Steam calculator](https://mysaleradar.ru/calculator) and paste a public Steam profile URL to see playtime, achievements and the estimated cost of buying the library again at known prices. Compare regions using games priced in both.
+
+When you return, the last completed estimate and cost per hour remain visible while prices refresh.
 
 *Screenshots use sample data.*
-
-[Full release notes for 5.1.0](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.0)
 
 ## Find a better price
 
@@ -81,7 +87,9 @@ In **Settings → Data**, select **Save backup**. Keep the JSON file private. Us
 <details>
 <summary><b>How do I get price alerts?</b></summary>
 
-Open a game and select **Notifications**. Leave SaleRadar running or minimize it to the system tray for background checks.
+Messages stay in your account. To receive browser alerts, enable push on each device and allow notifications. For Windows pop-ups, keep SaleRadar open or minimize it to the system tray.
+
+To move an existing PC-only rule to your account, sign in through Steam in the app, open the rule, check the region and select **Save**.
 
 </details>
 
