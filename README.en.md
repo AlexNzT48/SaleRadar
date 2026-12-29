@@ -14,19 +14,19 @@
 
 SaleRadar helps you decide when and where to buy a game. Choose your region, compare Steam prices with other stores and see how often a game goes on sale. Browse without signing in on the web, on your phone or in the Windows app.
 
-[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.4/SaleRadar-5.1.4.zip)
+[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.5/SaleRadar-5.1.5.zip)
 
 ![SaleRadar home page with daily deals and giveaways](./home-en.png)
 
 *The screenshot shows sample prices in US dollars.*
 
-## What's new in 5.1.4
+## What's new in 5.1.5
 
-Game pages now have six tabs. You’ll find editions, bundles and PC requirements in **Overview**. Select the editions icon in the catalog to jump straight to purchase options. A green check mark replaces the button once SaleRadar has checked what each option includes.
+The website downloads price and game changes when an update is available for your saved catalog. You can keep browsing during the check. The duplicate notification has been removed.
 
-The giveaway list stays visible while it refreshes. SaleRadar prioritizes the first few covers and retries images that fail to load.
+On Windows, saved prices stay visible if the server is temporarily unreachable. After a failed startup check, SaleRadar retries in 30 seconds instead of immediately starting a full Steam scan.
 
-[Full release notes for 5.1.4](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.4)
+[Full release notes for 5.1.5](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.5)
 
 ## Estimate the value of your Steam library
 
