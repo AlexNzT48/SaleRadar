@@ -14,19 +14,21 @@
 
 SaleRadar helps you decide when and where to buy a game. Choose your region, compare Steam prices with other stores and see how often a game goes on sale. Browse without signing in on the web, on your phone or in the Windows app.
 
-[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.6/SaleRadar-5.1.6.zip)
+[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.7/SaleRadar-5.1.7.zip)
 
 ![SaleRadar home page with daily deals and giveaways](./home-en.png)
 
 *The screenshot shows sample prices in US dollars.*
 
-## What's new in 5.1.6
+## What's new in 5.1.7
 
-Windows updates now download from mysaleradar.ru. SaleRadar tries to resume interrupted transfers and switches to GitHub if the site is unavailable. Settings show the download source, progress and speed.
+The redesigned cart on the website and in Windows shows game covers, sale and regular prices, total savings and a budget bar. You can now open the catalog directly from an empty cart.
+Notifications now show event icons, timestamps and a badge for new messages.
+Missing catalog artwork now loads from Steam by AppID, including library and wishlist games without a listed price.
+Game details, prices and buttons now line up in both List and Compact views.
+Import Steam lists or remove their local copy in Settings → Data. Find DLC directly in your library.
 
-SaleRadar verifies the release signature and file checksum before installation. The Windows download button on the website now links directly to the ZIP archive.
-
-[Full release notes for 5.1.6](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.6)
+[Full release notes for 5.1.7](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.7)
 
 ## Estimate the value of your Steam library
 
