@@ -14,21 +14,21 @@
 
 SaleRadar helps you decide when and where to buy a game. Choose your region, compare Steam prices with other stores and see how often a game goes on sale. Browse without signing in on the web, on your phone or in the Windows app.
 
-[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.7/SaleRadar-5.1.7.zip)
+[Open in your browser](https://mysaleradar.ru/) · [Download for Windows](https://github.com/AlexNzT48/SaleRadar/releases/download/v5.1.8/SaleRadar-5.1.8.zip)
 
 ![SaleRadar home page with daily deals and giveaways](./home-en.png)
 
 *The screenshot shows sample prices in US dollars.*
 
-## What's new in 5.1.7
+## What's new in 5.1.8
 
-The redesigned cart on the website and in Windows shows game covers, sale and regular prices, total savings and a budget bar. You can now open the catalog directly from an empty cart.
-Notifications now show event icons, timestamps and a badge for new messages.
-Missing catalog artwork now loads from Steam by AppID, including library and wishlist games without a listed price.
-Game details, prices and buttons now line up in both List and Compact views.
-Import Steam lists or remove their local copy in Settings → Data. Find DLC directly in your library.
+The Steam region menu now shows country codes and currencies. A checkmark identifies the selected region.
+Wishlist and Library open and scroll faster. Show more loads up to 40 games without rebuilding existing cards.
+Removed manual Steam list imports and personal API key setup. Sync your lists through your SaleRadar account.
+Removed the duplicate calculator button from the Steam profile. The calculator remains in the sidebar.
+Fixed a gap below the notification buttons when scrolling.
 
-[Full release notes for 5.1.7](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.7)
+[Full release notes for 5.1.8](https://github.com/AlexNzT48/SaleRadar/releases/tag/v5.1.8)
 
 ## Estimate the value of your Steam library
 
